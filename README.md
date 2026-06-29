@@ -1,2 +1,2 @@
-# sql-select-fundamentals
-practica select sql
+¿Por qué es mala práctica usar SELECT * en producción? Consume mucha memoria y tiempo en bases muy extensas. 2 casi nunca es necsario traer toda la base completa, solo a veces cuando queremos visualizar la base si es necesaria. 
+¿Por qué son importantes los alias para un stakeholder no técnico? muchas veces las tablas o bases tienen nombres tecnicos o en otro idioma o están abreviados. El analista lo conoce pero la persona final no lo identifica, es el claro ejemplo de total_amount donde tendriamos que transformalo en precio_total por ejemplo ´para que se entienda.
